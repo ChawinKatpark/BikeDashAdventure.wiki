@@ -43,7 +43,7 @@
 [Bike Dash Adventure](https://scratch.mit.edu/projects/892453703/) 
 
 
-## สมาชิกกลุ่ม :
+## สมาชิกกลุ่ม
 1. นายวีรวิชญ์ ยิ่งศิริธัญรัฐ (Manager)
 2. นายชวิน เกตุภาค (Programmer)
 3. น.ส.ณัฐชานันท์ ภัทรประดิษฐ์กุล (Designer)
