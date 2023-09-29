@@ -43,7 +43,7 @@ _แบมือ_ ระหว่างที่อยู่กลางอา�
 [Bike Dash Adventure v2](https://drive.google.com/file/d/1Wwzrru-WJ9cF_NxyDhPXPeOB-F3F8h19/view?usp=sharing) 
 
 
-## สมาชิกกลุ่ม :
+## สมาชิกกลุ่ม
 1. นายวีรวิชญ์ ยิ่งศิริธัญรัฐ (Manager)
 2. นายชวิน เกตุภาค (Programmer)
 3. น.ส.ณัฐชานันท์ ภัทรประดิษฐ์กุล (Designer)
