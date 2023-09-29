@@ -8,5 +8,6 @@ Welcome to our Scratch Project's wiki!
 
 เกมของพวกเรามีอยู่ 2 เวอร์ชั่นด้วยกันคือ
 1. Bike Dash Adventure (Original)ใช้คีย์บอร์ดในการควบคุมเกม
+https://github.com/ChawinKatpark/ScratchProject18.wiki.git
 
 2. Bike Dash Adventure v2 ใช้มือ (เซนเซอร์ตรวจจับจากกล้อง webcam) ในการควบคุมเกม
