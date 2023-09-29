@@ -2,17 +2,17 @@
 
 ![image](https://github.com/ChawinKatpark/ScratchProject18/assets/141801767/409b93db-2d18-49bd-a508-dcd63179b35d)
 
-## Story :
+## Story
 อเล็กซ์ เด็กน้อยที่ชื่นชอบการปั่นจักรยาน เขาค้นพบเส้นทางที่ผ่านถนนในเมืองที่พลุกพล่านและสถานที่ต่างๆ สุดระทึก
 เขาต้องหลบสิ่งกีดขวาง เร่งความเร็วผ่านความท้าทาย และสะสมคะแนนที่เขาได้รับตามเส้นทาง
 
-## Concept : 
+## Concept
 1. เกมเป็นแนว Endless runner
 2. กราฟฟิกแนวการ์ตูน โดยการที่ผู้เล่นจะต้องหลบสิ่งกีดขวาง 
 3. ผู้เล่นสามารถสะสมคะแนนตามเส้นทาง
 
 
-## วิธีเล่น :
+## วิธีเล่น
 _กำมือ_ เพื่อกระโดดหลบสิ่งกีดขวาง
 
 ![image](https://github.com/ChawinKatpark/ScratchProject18/assets/141801767/d93f9161-8efd-45b2-abc7-f5ad7a9ac4d8)
@@ -39,7 +39,7 @@ _แบมือ_ ระหว่างที่อยู่กลางอา�
 
 
 
-## Link Scratch : 
+## Link Scratch
 [Bike Dash Adventure v2](https://drive.google.com/file/d/1Wwzrru-WJ9cF_NxyDhPXPeOB-F3F8h19/view?usp=sharing) 
 
 
