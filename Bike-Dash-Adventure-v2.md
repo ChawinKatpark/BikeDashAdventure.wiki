@@ -1,6 +1,7 @@
 # **Bike Dash Adventure v2**
 
-![image](https://github.com/ChawinKatpark/ScratchProject18/assets/141801767/409b93db-2d18-49bd-a508-dcd63179b35d)
+![image](https://github.com/ChawinKatpark/ScratchProject18/assets/141801767/79d327eb-645a-4815-aefc-6a27f8c74aa8)
+
 
 ## Story
 อเล็กซ์ เด็กน้อยที่ชื่นชอบการปั่นจักรยาน เขาค้นพบเส้นทางที่ผ่านถนนในเมืองที่พลุกพล่านและสถานที่ต่างๆ สุดระทึก
@@ -15,12 +16,13 @@
 ## วิธีเล่น
 _กำมือ_ เพื่อกระโดดหลบสิ่งกีดขวาง
 
-![image](https://github.com/ChawinKatpark/ScratchProject18/assets/141801767/d93f9161-8efd-45b2-abc7-f5ad7a9ac4d8)
+![image](https://github.com/ChawinKatpark/ScratchProject18/assets/141801767/be577146-c6b9-4133-a7c6-8d7e42c90dbd)          ![image](https://github.com/ChawinKatpark/ScratchProject18/assets/141801767/d93f9161-8efd-45b2-abc7-f5ad7a9ac4d8)
 
 
-_แบมือ_ ระหว่างที่อยู่กลางอากาศเพื่อให้ตกลงมาสู่พื้นได้เร็วขึ้น 
+_แบมือ_ เพื่อให้ตัวละครหยุดจากการกระโดดและตกลงมาสู่พื้นได้เร็วขึ้น 
 
-![image](https://github.com/ChawinKatpark/ScratchProject18/assets/141801767/19d6d449-0f1a-4b00-9e5a-54765291c1ce)
+
+![image](https://github.com/ChawinKatpark/ScratchProject18/assets/141801767/9a9125c8-9e7b-44f5-890a-bf2ffb8a7c96)          ![image](https://github.com/ChawinKatpark/ScratchProject18/assets/141801767/19d6d449-0f1a-4b00-9e5a-54765291c1ce)
 
 
 ในระหว่างการเล่น ผู้เล่นควรเก็บเหรียญ (คะแนน) ให้ได้มากที่สุดโดยไม่ชนสิ่งกีดขวางใดๆ เมื่อผู้เล่นได้คะแนนมาจำนวนหนึ่ง ฉากพื้นหลังและสิ่งกีดขวางจะเปลี่ยนไปเรื่อยๆ และความเร็วของเกมก็จะมากขึ้นตาม
