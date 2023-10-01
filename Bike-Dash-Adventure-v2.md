@@ -41,5 +41,5 @@ _แบมือ_ เพื่อให้ตัวละครหยุดจ�
 
 
 
-## Link Scratch
+## Link Scratch (Download)
 [Bike Dash Adventure v2](https://drive.google.com/file/d/1Wwzrru-WJ9cF_NxyDhPXPeOB-F3F8h19/view?usp=sharing) 
