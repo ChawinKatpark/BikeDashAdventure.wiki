@@ -9,3 +9,12 @@ Welcome to our Scratch Project's wiki!
 เกมของพวกเรามีอยู่ 2 เวอร์ชั่นด้วยกันคือ
 1. Bike Dash Adventure (Original): ใช้คีย์บอร์ดในการควบคุมเกม
 2. Bike Dash Adventure v2: ใช้มือ _(เซนเซอร์ตรวจจับจากกล้อง webcam)_ ในการควบคุมเกม
+
+## สมาชิกกลุ่ม
+1. นายวีรวิชญ์ ยิ่งศิริธัญรัฐ (Manager)
+2. นายชวิน เกตุภาค (Programmer)
+3. น.ส.ณัฐชานันท์ ภัทรประดิษฐ์กุล (Designer)
+4. นายพชร กัณธิจัย (Tester)
+
+![image](https://github.com/ChawinKatpark/ScratchProject18/assets/141801767/4d8d845d-b278-4131-85a7-a14694708a16)
+
